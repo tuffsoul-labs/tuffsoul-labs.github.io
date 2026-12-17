@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">TUFF SOUL LABS neon YouTube icon</title>
+  <desc id="desc">A glowing violet glass rounded-square containing a magenta play screen and bright play triangle.</desc>
+  <defs>
+    <linearGradient id="frame" x1="13" y1="8" x2="116" y2="121" gradientUnits="userSpaceOnUse"><stop stop-color="#F078FF"/><stop offset=".48" stop-color="#8B35FF"/><stop offset="1" stop-color="#D946EF"/></linearGradient>
+    <linearGradient id="glass" x1="25" y1="18" x2="105" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#28133D"/><stop offset=".55" stop-color="#110B20"/><stop offset="1" stop-color="#21102F"/></linearGradient>
+    <linearGradient id="screen" x1="38" y1="42" x2="91" y2="91" gradientUnits="userSpaceOnUse"><stop stop-color="#FF4EC8"/><stop offset=".55" stop-color="#D927B8"/><stop offset="1" stop-color="#8F35E9"/></linearGradient>
+    <linearGradient id="play" x1="54" y1="48" x2="78" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7D9FF"/></linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="4.5" result="blur"/><feColorMatrix in="blur" type="matrix" values="0.65 0 0 0 0.38 0 0.3 0 0 0.08 0 0 1 0 0.95 0 0 0 0.85 0" result="tint"/><feMerge><feMergeNode in="tint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="screenGlow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g filter="url(#glow)">
+    <rect x="8" y="8" width="112" height="112" rx="31" fill="url(#glass)" stroke="url(#frame)" stroke-width="3"/>
+    <path d="M23 38C28 23 43 17 61 17H83" stroke="#F8B5FF" stroke-opacity=".42" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M18 75V58" stroke="#B66BFF" stroke-opacity=".42" stroke-width="2" stroke-linecap="round"/>
+    <path d="M105 86C101 105 88 112 68 112H48" stroke="#8B35FF" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#screenGlow)">
+    <rect x="29" y="39" width="70" height="50" rx="16" fill="url(#screen)" stroke="#FF83E7" stroke-opacity=".9" stroke-width="1.5"/>
+    <path d="M57 51.5C57 50.3 58.3 49.6 59.3 50.2L78.2 61.1C79.3 61.7 79.3 63.3 78.2 63.9L59.3 74.8C58.3 75.4 57 74.7 57 73.5V51.5Z" fill="url(#play)"/>
+  </g>
+</svg>
